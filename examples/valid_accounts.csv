@@ -1,0 +1,13 @@
+Member,Parent,Alias,Data Storage,Account Type
+Total Accounts,,Total Accounts,Label Only,
+Income Statement,Total Accounts,Income Statement,Label Only,
+Net Revenue,Income Statement,Net Revenue,Dynamic Calc,Revenue
+Product Sales,Net Revenue,Product Sales,Store,Revenue
+Service Sales,Net Revenue,Service Sales,Store,Revenue
+Operating Expenses,Income Statement,Operating Expenses,Dynamic Calc,Expense
+Payroll,Operating Expenses,Payroll,Store,Expense
+Marketing,Operating Expenses,Marketing,Store,Expense
+Balance Sheet,Total Accounts,Balance Sheet,Label Only,
+Cash,Balance Sheet,Cash,Store,Asset
+Accounts Payable,Balance Sheet,Accounts Payable,Store,Liability
+Payroll,Balance Sheet,Payroll (shared),Shared,Expense
